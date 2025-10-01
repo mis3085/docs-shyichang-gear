@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.shyichang-gear.com/sitemap.xml
